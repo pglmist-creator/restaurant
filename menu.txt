@@ -1,7 +1,7 @@
 Sultan's Dine
 
 Menu 2026
-1. Kacchi : 500
-2. Biriyani : 200
+1. Kacchi : 450
+2. Biriyani : 270
 3. Murgi : 300
 4. Goru : 400
